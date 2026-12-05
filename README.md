@@ -14,11 +14,11 @@
 
 ![Graph-as-Policy in action](./assets/episode_0020_preview.gif)
 
-<sub>[Full resolution video (~2 min)](https://raw.githubusercontent.com/SelvamArul/SelvamArul/main/assets/episode_0020_oblique.mp4)</sub>
+<sub>[Watch full resolution (~2 min)](https://cdn.jsdelivr.net/gh/SelvamArul/SelvamArul@main/assets/episode_0020_oblique.mp4)</sub>
 
 *Recorded simulation episode: a **Graph-as-Policy** workflow, an explicit skill graph rather than a single end-to-end learned policy, for perception, manipulation, and task logic.*
 
-**From ~1:30** the last object in the bin rests against the wall; the robot performs a **nudge** to shift it toward the center so later grasps remain reliable. That nudge was not hand-authored: **agentic self-learning** added the behavior after reading failures on earlier simulation episodes (objects hugging the bin wall blocking picks) and editing the GaP workflow and its scripts until the batch succeeded.
+**The last object in the bin** rests against the wall; the robot performs a **nudge** to shift it toward the center so later grasps remain reliable. That nudge was not hand-authored: **agentic self-learning** added the behavior after reading failures on earlier simulation episodes (objects hugging the bin wall blocking picks) and editing the GaP workflow and its scripts until the batch succeeded.
 
 **Graph-as-Policy (GaP)** compiles a natural-language task into a verified graph of modular skills, improves it using simulation feedback, and runs that **graph** on simulators and real robots. It targets *variational automation*, reliable performance across varying instances.  
 [Code](https://github.com/graph-robots/graph-as-policy) · [Paper](https://arxiv.org/abs/2607.05369) · [Project page](https://graph-robots.github.io/gap/)
