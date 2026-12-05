@@ -16,12 +16,14 @@
   <a href="./assets/episode_0020_oblique.mp4">Download video</a>
 </video>
 
-*Recorded episode showing a **Graph-as-Policy** workflow executing in simulation: a typed skill graph (not a monolithic policy) stepping through perception, manipulation, and task-specific logic.*
+*Recorded simulation episode: a **Graph-as-Policy** workflow—a typed skill graph (not a monolithic policy) for perception, manipulation, and task logic.*
+
+**From ~1:30** the last object in the bin rests against the wall; the robot performs a **nudge** to shift it toward the center so later grasps remain reliable. That nudge was not hand-authored: **agentic self-learning** added the behavior after reading failures on earlier simulation episodes (objects hugging the bin wall blocking picks) and editing the GaP workflow and its scripts until the batch succeeded.
 
 **Graph-as-Policy (GaP)** compiles a natural-language task into a verified graph of modular skills, improves it using simulation feedback, and runs that **graph** on simulators and real robots. It targets *variational automation*—reliable performance across varying instances.  
 [Code](https://github.com/graph-robots/graph-as-policy) · [Paper](https://arxiv.org/abs/2607.05369) · [Project page](https://graph-robots.github.io/gap/)
 
-**Agentic self-learning** closes the loop around GaP: a coding agent authors a `workflow.json` policy, GaP validates it, **RoboSimStudio** rolls it out on training episodes, structured **feedback** (state, relations, outcomes) is rendered for the agent, and the agent edits the policy iteration until scores or budgets are met—then the best iterate is evaluated held-out and can be run on the real system.  
+**Agentic self-learning** closes the loop around GaP: a coding agent authors a `workflow.json` policy, GaP validates it, **RoboSimStudio** rolls it out on training episodes, structured **feedback** (state, relations, outcomes) is rendered for the agent, and the agent edits the policy—including new tactics such as the nudge above—until scores or budgets are met; the best iterate is then scored held-out and can run on hardware.  
 [Code](https://github.com/graph-robots/agentic-self-learning) · [Paper](https://arxiv.org/abs/2611.09030) · [Project page](https://graph-robots.github.io/agentic-self-learning/)
 
 [Publications & CV](https://selvamarul.github.io/) · [LinkedIn](https://www.linkedin.com/in/arulselvamperiyasamy)
