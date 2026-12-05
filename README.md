@@ -12,11 +12,9 @@
 
 #### Graph-as-Policy in action
 
-<a href="https://github.com/SelvamArul/SelvamArul/blob/main/assets/episode_0020_oblique.mp4">
-  <img src="https://raw.githubusercontent.com/SelvamArul/SelvamArul/main/assets/episode_0020_poster.jpg" alt="Graph-as-Policy in action: click to play demo video" width="100%" />
-</a>
+![Graph-as-Policy in action](./assets/episode_0020_preview.gif)
 
-<sub>Click the image to play the demo (~2 min).</sub>
+<sub>[Full resolution video (~2 min)](https://raw.githubusercontent.com/SelvamArul/SelvamArul/main/assets/episode_0020_oblique.mp4)</sub>
 
 *Recorded simulation episode: a **Graph-as-Policy** workflow, an explicit skill graph rather than a single end-to-end learned policy, for perception, manipulation, and task logic.*
 
