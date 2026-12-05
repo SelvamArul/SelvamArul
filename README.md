@@ -20,10 +20,10 @@
 
 **The last object in the bin** rests against the wall; the robot performs a **nudge** to shift it toward the center so later grasps remain reliable. That nudge was not hand-authored: **agentic self-learning** added the behavior after reading failures on earlier simulation episodes (objects hugging the bin wall blocking picks) and editing the GaP workflow and its scripts until the batch succeeded.
 
-**Graph-as-Policy (GaP)** compiles a natural-language task into a verified graph of modular skills, improves it using simulation feedback, and runs that **graph** on simulators and real robots. It targets *variational automation*, reliable performance across varying instances.  
+**Graph-as-Policy (GaP)** compiles language into a verified skill graph, refines it in simulation, and runs it on sim and real robots for *variational automation*.  
 [Code](https://github.com/graph-robots/graph-as-policy) · [Paper](https://arxiv.org/abs/2607.05369) · [Project page](https://graph-robots.github.io/gap/)
 
-**Agentic self-learning** closes the loop around GaP: a coding agent authors a `workflow.json` policy, GaP validates it, **RoboSimStudio** rolls it out on training episodes, structured **feedback** (state, relations, outcomes) is rendered for the agent, and the agent edits the policy, including new tactics such as the nudge above, until scores or budgets are met; the best iterate is then scored held-out and can run on hardware.  
+**Agentic self-learning** has a coding agent write and revise GaP workflows from **RoboSimStudio** rollouts and simulation feedback (including tactics such as the nudge above).  
 [Code](https://github.com/graph-robots/agentic-self-learning) · [Paper](https://arxiv.org/abs/2611.09030) · [Project page](https://graph-robots.github.io/agentic-self-learning/)
 
 [Publications & CV](https://selvamarul.github.io/) · [LinkedIn](https://www.linkedin.com/in/arulselvamperiyasamy)
