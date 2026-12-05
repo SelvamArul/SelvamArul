@@ -1,6 +1,6 @@
 ### Arul Selvam Periyasamy
 
-**Robotic Perception Expert** at [Neura Robotics](https://www.neura-robotics.com/). I work on perception and learning for **embodied systems**, connecting vision, language, and action on real platforms.
+**Robotic Perception Expert** at [Neura Robotics](https://www.neura-robotics.com/). I work on embodied perception and learning for real robots.
 
 **Personal interests:** **agentic robotics** and **[Graph-as-Policy (GaP)](https://graph-robots.github.io/gap/)**. I am exploring a **real → sim → real** pipeline to scale **variational automation**: persistent manipulation across many task instances where objects differ in geometry and pose, not one-off demos. The loop couples **[RoboSimStudio](https://robosimstudio.github.io/)** (rebuild and vary real tasks in simulation) with **[agentic self-learning](https://graph-robots.github.io/agentic-self-learning/)** (a coding agent writes, runs, and revises GaP workflows from simulation feedback) before deployment on hardware.
 
