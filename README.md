@@ -4,7 +4,7 @@
 
 **Personal interests:** **agentic robotics** and **[Graph-as-Policy (GaP)](https://graph-robots.github.io/gap/)**. I am exploring a **real → sim → real** pipeline to scale **variational automation**: persistent manipulation across many task instances where objects differ in geometry and pose, not one-off demos. The loop couples **[RoboSimStudio](https://robosimstudio.github.io/)** (rebuild and vary real tasks in simulation) with **[agentic self-learning](https://graph-robots.github.io/agentic-self-learning/)** (a coding agent writes, runs, and revises GaP workflows from simulation feedback) before deployment on hardware.
 
-**Earlier work** (still part of how I build systems): multi-object **6D pose** estimation and tracking, synthetic data, and competition-scale autonomous manipulation (**Team NimbRo** / **NimbRo Picking**).
+**Earlier work** (still part of how I build systems): multi-object **6D pose** estimation and tracking, synthetic data, and autonomous bin picking (**[Team NimbRo](https://www.ais.uni-bonn.de/index.html)** / **[NimbRo Picking](https://www.ais.uni-bonn.de/nimbro/Picking/index.html)**).
 
 **Background:** Ph.D., University of Bonn (Autonomous Intelligent Systems); research scientist in edge computing, Siemens AG.
 
